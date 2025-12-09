@@ -17,19 +17,22 @@ const Cards: CardProps[] = [
     title: "Online Billing, Invoicing, & Contracts",
     content:
       "Simple and secure control of your organization’s financial and legal transactions. Send customized invoices and contracts",
-    icon: <FiLayers className="" />,
+    icon: <FiLayers className="w-8 h-8 text-white"/>,
+     iconBgColor: "bg-blue-500",
   },
   {
     title: "Easy Scheduling & Attendance Tracking",
     content:
       "Schedule and reserve classrooms at one campus or multiple campuses. Keep detailed records of student attendance",
     icon: <BiCalendar />,
+    iconBgColor: "bg-orange-500",
   },
   {
     title: "Customer Tracking",
     content:
       "Automate and track emails to individuals or groups. Skilline’s built-in system helps organize your organization",
     icon: <BiUserMinus />,
+    iconBgColor: "bg-cyan-500",
   },
 ];
 
@@ -49,6 +52,7 @@ export default function PremierSection() {
             title={card.title}
             content={card.content}
             icon={card.icon}
+            iconBgColor={card.iconBgColor}
           />
         ))}
       </div>

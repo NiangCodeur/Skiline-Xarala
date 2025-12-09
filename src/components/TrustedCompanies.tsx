@@ -20,7 +20,7 @@ export default function TrustedCompanies() {
         </h2>
 
         {/* Logos */}
-        <div className="flex items-center justify-center gap-12 flex-wrap lg:flex-row flex-col">
+        <div className="grid grid-cols-2 md:flex items-center justify-center gap-12 flex-wrap lg:flex-row flex-col">
           {companies.map((company, index) => (
             <div key={index} className="opacity-30 hover:opacity-60 transition-opacity">
               <img 

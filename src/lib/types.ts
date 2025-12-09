@@ -7,6 +7,7 @@ export interface TitleSectionProps {
   titre: string,
   sousTitre: string,
   description?: string,
+
 }
 
 export interface CardProps {
@@ -14,6 +15,15 @@ export interface CardProps {
   content: string;
   icon: React.ReactNode;
   image?: string,
+   iconBgColor: string
+}
+
+export interface CardProps2 {
+  // title: string;
+  content: string;
+  icon: React.ReactNode;
+  image?: string,
+  iconBgColor: string
 }
 
 export interface Service {

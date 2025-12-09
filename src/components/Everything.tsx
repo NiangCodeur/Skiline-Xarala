@@ -5,8 +5,9 @@ import rightImage from "../assets/teacher-explaining.png"
 
 export default function Everything() {
   return (
-    <div className="block md:flex items-center justify-between container gap-3">
-      <div className="w-1/2 ml-20">
+    // <div className="container block md:flex items-center justify-between gap-3">
+      <div className="container flex items-center justify-between gap-3">
+      <div className="">
         <TitleSection
           titre="Everything you can do in a physical classroom"
           sousTitre=" you can do with Skilline"
@@ -17,7 +18,7 @@ export default function Everything() {
           className="bg-transparent border-b-2 py-2 rounded-none "
         />
       </div>
-      <img src={rightImage} className="w-1/2 h-[400px] object-cover" alt="" />
+      <img src={rightImage} className="w-110 object-cover" alt="" />
     </div>
   );
 }

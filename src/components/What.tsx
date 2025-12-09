@@ -23,16 +23,16 @@ export default function What() {
        />  
        </div>
 
-      <div className="flex items-center justify-between gap-6 my-45">
-        <div className="bg-[url(/images/placeholder.svg)] bg-center bg-no-repeat bg-cover w-full h-[300px] flex items-center justify-center flex-col gap-5">
-        <img src={leftImage} alt="" className="w-130" />
+      <div className="container flex items-center  my-45">
+        <div className="bg-[url(/images/placeholder.svg)] bg-center bg-no-repeat bg-cover w-full h-[300px] flex items-center justify-center flex-col ">
+        <img src={leftImage} alt="" className="w-110" />
         <div className="absolute flex flex-col gap-5 items-center justify-center">
           <h3 className="text-3xl font-bold text-white">FOR INSTRUCTORS</h3>
         <Button className="bg-transparent border-2 border-white" text="start a class today"/>
         </div>
         </div>
-        <div className="bg-[url(/images/placeholder.svg)] bg-center bg-no-repeat bg-cover w-full h-[300px] flex items-center justify-center flex-col gap-5">
-        <img src={rightImage} alt="" className="w-130" />
+        <div className="bg-[url(/images/placeholder.svg)] bg-center bg-no-repeat bg-cover w-full h-[300px] flex items-center justify-center flex-col ">
+        <img src={rightImage} alt="" className="w-110" />
         <div className="absolute items-center justify-center gap-5 flex flex-col">
           <h3 className="text-3xl font-bold text-white">FOR INSTRUCTORS</h3>
         <Button className="bg-cyan-500 text-white " text="Commencer maintenant"/>
